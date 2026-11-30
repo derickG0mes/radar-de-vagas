@@ -1,0 +1,762 @@
+[
+  {
+    "id": "cmp_001",
+    "name": "FinScale Tech",
+    "slug": "finscale-tech",
+    "initials": "FS",
+    "logo_color": "#1E40AF",
+    "tagline": "Infraestrutura de baixa latência para pagamentos instantâneos",
+    "industry": "FinTech",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://finscale.tech.br",
+    "is_verified": true,
+    "transparency_index": 94,
+    "transparency_note": "Divulga faixas salariais em todas as vagas e garante feedback estruturado em até 5 dias úteis.",
+    "created_at": "2024-02-14T14:20:00Z"
+  },
+  {
+    "id": "cmp_002",
+    "name": "VeloLog Sistemas",
+    "slug": "velolog-sistemas",
+    "initials": "VL",
+    "logo_color": "#047857",
+    "tagline": "Roteirização inteligente e rastreamento de cargas em tempo real",
+    "industry": "Logística",
+    "size_range": "251-1000",
+    "headquarters": {
+      "city": "Curitiba",
+      "state": "PR"
+    },
+    "website": "https://velolog.tech.br",
+    "is_verified": true,
+    "transparency_index": 89,
+    "transparency_note": "Apresenta tabela salarial clara por nível e detalha todas as etapas técnicas no anúncio.",
+    "created_at": "2024-03-08T11:05:00Z"
+  },
+  {
+    "id": "cmp_003",
+    "name": "VitaCare Digital",
+    "slug": "vitacare-digital",
+    "initials": "VC",
+    "logo_color": "#0D9488",
+    "tagline": "Prontuário eletrônico interoperável e telemedicina clínica",
+    "industry": "HealthTech",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Belo Horizonte",
+      "state": "MG"
+    },
+    "website": "https://vitacare.tech.br",
+    "is_verified": true,
+    "transparency_index": 91,
+    "transparency_note": "Alta taxa de resposta aos candidatos e política aberta de remuneração e benefícios.",
+    "created_at": "2024-04-19T16:45:00Z"
+  },
+  {
+    "id": "cmp_004",
+    "name": "NuvemBase Cloud",
+    "slug": "nuvembase-cloud",
+    "initials": "NB",
+    "logo_color": "#4338CA",
+    "tagline": "Orquestração multi-cloud e observabilidade nativa para Kubernetes",
+    "industry": "Infraestrutura",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "Florianópolis",
+      "state": "SC"
+    },
+    "website": "https://nuvembase.tech.br",
+    "is_verified": true,
+    "transparency_index": 96,
+    "transparency_note": "Referência em transparência salarial, testes práticos remunerados e retorno técnico detalhado.",
+    "created_at": "2024-01-22T09:30:00Z"
+  },
+  {
+    "id": "cmp_005",
+    "name": "TrilhaEdu",
+    "slug": "trilhaedu",
+    "initials": "TE",
+    "logo_color": "#D97706",
+    "tagline": "Plataforma adaptativa de aprendizagem para ensino técnico e superior",
+    "industry": "EdTech",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Recife",
+      "state": "PE"
+    },
+    "website": "https://trilhaedu.tech.br",
+    "is_verified": true,
+    "transparency_index": 87,
+    "transparency_note": "Publica valores de CLT e PJ abertamente e mantém cronograma rigoroso nas entrevistas.",
+    "created_at": "2024-05-11T13:15:00Z"
+  },
+  {
+    "id": "cmp_006",
+    "name": "NexaPay Brasil",
+    "slug": "nexapay-brasil",
+    "initials": "NP",
+    "logo_color": "#2563EB",
+    "tagline": "Gateway de pagamentos recorrentes e conciliação bancária automatizada",
+    "industry": "FinTech",
+    "size_range": "251-1000",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://nexapay.tech.br",
+    "is_verified": true,
+    "transparency_index": 72,
+    "transparency_note": "Divulga faixas na maioria das posições, mas o retorno após etapa técnica pode levar até 10 dias.",
+    "created_at": "2024-06-03T10:00:00Z"
+  },
+  {
+    "id": "cmp_007",
+    "name": "LojaFácil Commerce",
+    "slug": "lojafacil-commerce",
+    "initials": "LF",
+    "logo_color": "#EA580C",
+    "tagline": "Checkout headless e motores de recomendação para varejo digital",
+    "industry": "E-commerce",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "Campinas",
+      "state": "SP"
+    },
+    "website": "https://lojafacil.tech.br",
+    "is_verified": true,
+    "transparency_index": 85,
+    "transparency_note": "Informa teto orçamentário logo na triagem e oferece feedback objetivo em todas as reprovações.",
+    "created_at": "2024-07-18T15:40:00Z"
+  },
+  {
+    "id": "cmp_008",
+    "name": "RotaLivre Mobilidade",
+    "slug": "rotalivre-mobilidade",
+    "initials": "RL",
+    "logo_color": "#0284C7",
+    "tagline": "Telemetria veicular e gestão de frotas corporativas conectadas",
+    "industry": "Mobilidade",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Porto Alegre",
+      "state": "RS"
+    },
+    "website": "https://rotalivre.tech.br",
+    "is_verified": true,
+    "transparency_index": 68,
+    "transparency_note": "Processo bem estruturado, porém algumas vagas sênior exibem faixa salarial apenas na proposta.",
+    "created_at": "2024-08-09T12:10:00Z"
+  },
+  {
+    "id": "cmp_009",
+    "name": "FluxoERP",
+    "slug": "fluxoerp",
+    "initials": "FE",
+    "logo_color": "#475569",
+    "tagline": "Software de gestão fiscal e contábil para indústrias de médio porte",
+    "industry": "SaaS B2B",
+    "size_range": "251-1000",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://fluxoerp.tech.br",
+    "is_verified": false,
+    "transparency_index": 34,
+    "transparency_note": "Frequentemente omite faixas salariais e possui relatos recorrentes de falta de retorno pós-teste.",
+    "created_at": "2024-09-01T17:25:00Z"
+  },
+  {
+    "id": "cmp_010",
+    "name": "PixelForja Studios",
+    "slug": "pixelforja-studios",
+    "initials": "PF",
+    "logo_color": "#7C3AED",
+    "tagline": "Desenvolvimento de jogos multiplayer multiplataforma e ferramentas gráficas",
+    "industry": "Games",
+    "size_range": "11-50",
+    "headquarters": {
+      "city": "Rio de Janeiro",
+      "state": "RJ"
+    },
+    "website": "https://pixelforja.tech.br",
+    "is_verified": true,
+    "transparency_index": 88,
+    "transparency_note": "Comunicação direta com líderes técnicos, sem testes longos e com valores publicados no anúncio.",
+    "created_at": "2024-10-12T14:50:00Z"
+  },
+  {
+    "id": "cmp_011",
+    "name": "MercadoPonto",
+    "slug": "mercadoponto",
+    "initials": "MP",
+    "logo_color": "#CA8A04",
+    "tagline": "Ecossistema B2B conectando distribuidores regionais e pequenos lojistas",
+    "industry": "Marketplace",
+    "size_range": "1000+",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://mercadoponto.tech.br",
+    "is_verified": true,
+    "transparency_index": 74,
+    "transparency_note": "Faixas salariais transparentes e benefícios claros, embora o processo seletivo tenha muitas etapas.",
+    "created_at": "2024-02-28T08:40:00Z"
+  },
+  {
+    "id": "cmp_012",
+    "name": "CrediÁgil",
+    "slug": "crediagil",
+    "initials": "CA",
+    "logo_color": "#059669",
+    "tagline": "Motor de análise de crédito em tempo real baseado em Open Finance",
+    "industry": "FinTech",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Brasília",
+      "state": "DF"
+    },
+    "website": "https://crediagil.tech.br",
+    "is_verified": true,
+    "transparency_index": 92,
+    "transparency_note": "Divulga orçamento exato da vaga e realiza live coding colaborativo sem pegadinhas algorítmicas.",
+    "created_at": "2024-04-04T11:30:00Z"
+  },
+  {
+    "id": "cmp_013",
+    "name": "SaudeConecta",
+    "slug": "saudeconecta",
+    "initials": "SC",
+    "logo_color": "#DC2626",
+    "tagline": "Agendamento hospitalar integrado e gestão de leitos para redes privadas",
+    "industry": "HealthTech",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://saudeconecta.tech.br",
+    "is_verified": false,
+    "transparency_index": 28,
+    "transparency_note": "Não divulga salários antecipadamente e registra alta taxa de encerramento de vagas sem aviso.",
+    "created_at": "2024-11-15T16:00:00Z"
+  },
+  {
+    "id": "cmp_014",
+    "name": "DataPulso Analytics",
+    "slug": "datapulso-analytics",
+    "initials": "DP",
+    "logo_color": "#4F46E5",
+    "tagline": "Engenharia de dados self-service e pipelines de BI em tempo real",
+    "industry": "SaaS B2B",
+    "size_range": "11-50",
+    "headquarters": {
+      "city": "Florianópolis",
+      "state": "SC"
+    },
+    "website": "https://datapulso.tech.br",
+    "is_verified": true,
+    "transparency_index": 95,
+    "transparency_note": "Processo ágil em até 2 semanas, faixa salarial aberta e retorno individualizado dos engenheiros.",
+    "created_at": "2025-01-10T10:15:00Z"
+  },
+  {
+    "id": "cmp_015",
+    "name": "CargaRápida Tech",
+    "slug": "cargarapida-tech",
+    "initials": "CR",
+    "logo_color": "#B45309",
+    "tagline": "Automação de centros de distribuição e torre de controle logística",
+    "industry": "Logística",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "Campinas",
+      "state": "SP"
+    },
+    "website": "https://cargarapida.tech.br",
+    "is_verified": true,
+    "transparency_index": 65,
+    "transparency_note": "Boa clareza técnica, mas o alinhamento salarial ocorre apenas na conversa final com RH.",
+    "created_at": "2024-07-29T13:45:00Z"
+  },
+  {
+    "id": "cmp_016",
+    "name": "AprendeMais Lab",
+    "slug": "aprendemais-lab",
+    "initials": "AL",
+    "logo_color": "#9333EA",
+    "tagline": "Ambiente virtual de ensino de programação e laboratórios em nuvem",
+    "industry": "EdTech",
+    "size_range": "11-50",
+    "headquarters": {
+      "city": "Belo Horizonte",
+      "state": "MG"
+    },
+    "website": "https://aprendemais.tech.br",
+    "is_verified": true,
+    "transparency_index": 84,
+    "transparency_note": "Publica faixas reais sem amplitudes exageradas e disponibiliza guia público do processo seletivo.",
+    "created_at": "2025-02-05T09:50:00Z"
+  },
+  {
+    "id": "cmp_017",
+    "name": "KubeGuard Security",
+    "slug": "kubeguard-security",
+    "initials": "KG",
+    "logo_color": "#0F766E",
+    "tagline": "Segurança ofensiva automatizada e proteção de workloads em nuvem",
+    "industry": "Infraestrutura",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Recife",
+      "state": "PE"
+    },
+    "website": "https://kubeguard.tech.br",
+    "is_verified": true,
+    "transparency_index": 93,
+    "transparency_note": "Transparência total em remuneração CLT/PJ e avaliação baseada em revisão de arquitetura.",
+    "created_at": "2024-08-21T14:05:00Z"
+  },
+  {
+    "id": "cmp_018",
+    "name": "VarejoMax Digital",
+    "slug": "varejomax-digital",
+    "initials": "VM",
+    "logo_color": "#E11D48",
+    "tagline": "Plataforma omnichannel para grandes redes de moda e departamento",
+    "industry": "E-commerce",
+    "size_range": "251-1000",
+    "headquarters": {
+      "city": "Curitiba",
+      "state": "PR"
+    },
+    "website": "https://varejomax.tech.br",
+    "is_verified": false,
+    "transparency_index": 41,
+    "transparency_note": "Exige desafios técnicos extensos antes de revelar o orçamento aprovado para a contratação.",
+    "created_at": "2024-06-17T18:10:00Z"
+  },
+  {
+    "id": "cmp_019",
+    "name": "Mobilis Urbano",
+    "slug": "mobilis-urbano",
+    "initials": "MU",
+    "logo_color": "#0369A1",
+    "tagline": "Bilhetagem digital por aproximação e planejamento de transporte público",
+    "industry": "Mobilidade",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://mobilis.tech.br",
+    "is_verified": true,
+    "transparency_index": 86,
+    "transparency_note": "Garante retorno a todos os entrevistados e mantém faixas alinhadas ao mercado.",
+    "created_at": "2024-05-24T11:20:00Z"
+  },
+  {
+    "id": "cmp_020",
+    "name": "TrocaDireta",
+    "slug": "trocadireta",
+    "initials": "TD",
+    "logo_color": "#16A34A",
+    "tagline": "Marketplace auditado de eletrônicos recondicionados com garantia",
+    "industry": "Marketplace",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Rio de Janeiro",
+      "state": "RJ"
+    },
+    "website": "https://trocadireta.tech.br",
+    "is_verified": true,
+    "transparency_index": 83,
+    "transparency_note": "Informa salário, modelo de trabalho e composição do time diretamente na descrição da vaga.",
+    "created_at": "2025-03-02T15:30:00Z"
+  },
+  {
+    "id": "cmp_021",
+    "name": "BancoNorte Digital",
+    "slug": "banconorte-digital",
+    "initials": "BN",
+    "logo_color": "#1D4ED8",
+    "tagline": "Conta digital PJ e soluções de câmbio automatizado para exportadores",
+    "industry": "FinTech",
+    "size_range": "1000+",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://banconorte.tech.br",
+    "is_verified": true,
+    "transparency_index": 70,
+    "transparency_note": "Pacote de benefícios transparente, mas processos costumam durar mais de quatro semanas.",
+    "created_at": "2024-01-30T10:45:00Z"
+  },
+  {
+    "id": "cmp_022",
+    "name": "DocFlow Automação",
+    "slug": "docflow-automacao",
+    "initials": "DF",
+    "logo_color": "#6D28D9",
+    "tagline": "Assinatura eletrônica e gestão inteligente de contratos corporativos",
+    "industry": "SaaS B2B",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Porto Alegre",
+      "state": "RS"
+    },
+    "website": "https://docflow.tech.br",
+    "is_verified": true,
+    "transparency_index": 90,
+    "transparency_note": "Processo enxuto em três conversas, faixa aberta e envio sistemático de feedback.",
+    "created_at": "2024-11-04T12:00:00Z"
+  },
+  {
+    "id": "cmp_023",
+    "name": "MedTrack Clínicas",
+    "slug": "medtrack-clinicas",
+    "initials": "MT",
+    "logo_color": "#0891B2",
+    "tagline": "Automação de faturamento TISS e jornada digital do paciente",
+    "industry": "HealthTech",
+    "size_range": "11-50",
+    "headquarters": {
+      "city": "Curitiba",
+      "state": "PR"
+    },
+    "website": "https://medtrack.tech.br",
+    "is_verified": true,
+    "transparency_index": 88,
+    "transparency_note": "Publica valores fechados por senioridade e realiza entrevistas técnicas práticas de 1 hora.",
+    "created_at": "2025-04-14T14:10:00Z"
+  },
+  {
+    "id": "cmp_024",
+    "name": "Estúdio Tucano",
+    "slug": "estudio-tucano",
+    "initials": "ET",
+    "logo_color": "#F59E0B",
+    "tagline": "Jogos mobile casuais e infraestrutura de live-ops para estúdios indie",
+    "industry": "Games",
+    "size_range": "11-50",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://estudiotucano.tech.br",
+    "is_verified": true,
+    "transparency_index": 64,
+    "transparency_note": "Time acolhedor e bom retorno técnico, mas valores salariais variam bastante conforme negociação.",
+    "created_at": "2025-01-27T16:20:00Z"
+  },
+  {
+    "id": "cmp_025",
+    "name": "FreteNorte",
+    "slug": "fretenorte",
+    "initials": "FN",
+    "logo_color": "#991B1B",
+    "tagline": "Cotação de frete fracionado e rastreio multimodal para indústrias",
+    "industry": "Logística",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Recife",
+      "state": "PE"
+    },
+    "website": "https://fretenorte.tech.br",
+    "is_verified": false,
+    "transparency_index": 31,
+    "transparency_note": "Vagas sem faixa salarial e histórico de falta de resposta após entrega de projeto prático.",
+    "created_at": "2024-12-09T09:15:00Z"
+  },
+  {
+    "id": "cmp_026",
+    "name": "VitrineWeb",
+    "slug": "vitrineweb",
+    "initials": "VW",
+    "logo_color": "#DB2777",
+    "tagline": "Construtor de lojas virtuais de alta conversão e catálogo distribuído",
+    "industry": "E-commerce",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "Florianópolis",
+      "state": "SC"
+    },
+    "website": "https://vitrineweb.tech.br",
+    "is_verified": true,
+    "transparency_index": 91,
+    "transparency_note": "Alta transparência nas bandas salariais e documentação clara sobre cultura async-first.",
+    "created_at": "2024-03-25T13:05:00Z"
+  },
+  {
+    "id": "cmp_027",
+    "name": "SaberVivo",
+    "slug": "sabervivo",
+    "initials": "SV",
+    "logo_color": "#2563EB",
+    "tagline": "Plataforma de educação corporativa e trilhas de upskilling em IA",
+    "industry": "EdTech",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://sabervivo.tech.br",
+    "is_verified": true,
+    "transparency_index": 75,
+    "transparency_note": "Divulga salários na maior parte das vagas, com etapas bem definidas e feedback padrão.",
+    "created_at": "2024-09-18T11:40:00Z"
+  },
+  {
+    "id": "cmp_028",
+    "name": "RedeCore Infra",
+    "slug": "redecore-infra",
+    "initials": "RC",
+    "logo_color": "#334155",
+    "tagline": "Edge computing, CDN privada e mitigação de DDoS na América Latina",
+    "industry": "Infraestrutura",
+    "size_range": "251-1000",
+    "headquarters": {
+      "city": "Campinas",
+      "state": "SP"
+    },
+    "website": "https://redecore.tech.br",
+    "is_verified": true,
+    "transparency_index": 85,
+    "transparency_note": "Faixas salariais explícitas e avaliação técnica focada em cenários reais de produção.",
+    "created_at": "2024-04-29T15:55:00Z"
+  },
+  {
+    "id": "cmp_029",
+    "name": "FeiraOnline",
+    "slug": "feiraonline",
+    "initials": "FO",
+    "logo_color": "#B91C1C",
+    "tagline": "Marketplace de insumos agrícolas e compras coletivas para produtores",
+    "industry": "Marketplace",
+    "size_range": "251-1000",
+    "headquarters": {
+      "city": "Belo Horizonte",
+      "state": "MG"
+    },
+    "website": "https://feiraonline.tech.br",
+    "is_verified": false,
+    "transparency_index": 38,
+    "transparency_note": "Baixa previsibilidade nas etapas e propostas frequentemente abaixo da pretensão alinhada.",
+    "created_at": "2024-10-30T17:00:00Z"
+  },
+  {
+    "id": "cmp_030",
+    "name": "ViaCerta Transportes",
+    "slug": "viacerta-transportes",
+    "initials": "VT",
+    "logo_color": "#0D9488",
+    "tagline": "Fretamento corporativo sob demanda e roteirização dinâmica de vans",
+    "industry": "Mobilidade",
+    "size_range": "11-50",
+    "headquarters": {
+      "city": "Brasília",
+      "state": "DF"
+    },
+    "website": "https://viacerta.tech.br",
+    "is_verified": true,
+    "transparency_index": 82,
+    "transparency_note": "Informa salário no primeiro contato e conclui processos em menos de três semanas.",
+    "created_at": "2025-05-06T10:25:00Z"
+  },
+  {
+    "id": "cmp_031",
+    "name": "CofreDigital Tech",
+    "slug": "cofredigital-tech",
+    "initials": "CD",
+    "logo_color": "#1E3A8A",
+    "tagline": "Custódia criptográfica e infraestrutura de tesouraria programável",
+    "industry": "FinTech",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Rio de Janeiro",
+      "state": "RJ"
+    },
+    "website": "https://cofredigital.tech.br",
+    "is_verified": true,
+    "transparency_index": 97,
+    "transparency_note": "Pontuação máxima em clareza salarial, feedbacks técnicos escritos e respeito aos prazos.",
+    "created_at": "2024-06-12T09:10:00Z"
+  },
+  {
+    "id": "cmp_032",
+    "name": "GestorPro SaaS",
+    "slug": "gestorpro-saas",
+    "initials": "GP",
+    "logo_color": "#4F46E5",
+    "tagline": "CRM B2B e automação de vendas com inteligência conversacional",
+    "industry": "SaaS B2B",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://gestorpro.tech.br",
+    "is_verified": true,
+    "transparency_index": 89,
+    "transparency_note": "Exibe bandas salariais e bônus de PLR diretamente na página de carreiras.",
+    "created_at": "2024-07-07T14:35:00Z"
+  },
+  {
+    "id": "cmp_033",
+    "name": "BioSinal Saúde",
+    "slug": "biosinal-saude",
+    "initials": "BS",
+    "logo_color": "#0E7490",
+    "tagline": "Monitoramento remoto de pacientes crônicos via dispositivos vestíveis",
+    "industry": "HealthTech",
+    "size_range": "251-1000",
+    "headquarters": {
+      "city": "Porto Alegre",
+      "state": "RS"
+    },
+    "website": "https://biosinal.tech.br",
+    "is_verified": true,
+    "transparency_index": 71,
+    "transparency_note": "Processo técnico respeitoso, porém com demora na aprovação final da carta-proposta.",
+    "created_at": "2024-08-14T11:50:00Z"
+  },
+  {
+    "id": "cmp_034",
+    "name": "MalhaLog",
+    "slug": "malhalog",
+    "initials": "ML",
+    "logo_color": "#15803D",
+    "tagline": "Malha logística hiperlocal e fulfillment urbano same-day",
+    "industry": "Logística",
+    "size_range": "1000+",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://malhalog.tech.br",
+    "is_verified": true,
+    "transparency_index": 84,
+    "transparency_note": "Divulga faixas de remuneração e trilha de carreira técnica de forma consistente.",
+    "created_at": "2024-02-05T16:15:00Z"
+  },
+  {
+    "id": "cmp_035",
+    "name": "CarrinhoCheio",
+    "slug": "carrinhocheio",
+    "initials": "CC",
+    "logo_color": "#C2410C",
+    "tagline": "Plataforma de assinaturas e clubes de recorrência para marcas D2C",
+    "industry": "E-commerce",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Belo Horizonte",
+      "state": "MG"
+    },
+    "website": "https://carrinhocheio.tech.br",
+    "is_verified": true,
+    "transparency_index": 69,
+    "transparency_note": "Publica faixas na maioria das vagas, com retorno ágil nas fases iniciais.",
+    "created_at": "2025-02-19T13:20:00Z"
+  },
+  {
+    "id": "cmp_036",
+    "name": "CampusDigital",
+    "slug": "campusdigital",
+    "initials": "CD",
+    "logo_color": "#7E22CE",
+    "tagline": "Gestão acadêmica em nuvem e analytics de retenção estudantil",
+    "industry": "EdTech",
+    "size_range": "11-50",
+    "headquarters": {
+      "city": "Florianópolis",
+      "state": "SC"
+    },
+    "website": "https://campusdigital.tech.br",
+    "is_verified": true,
+    "transparency_index": 90,
+    "transparency_note": "Transparência salarial completa e pair programming leve no lugar de testes extensos.",
+    "created_at": "2025-06-01T10:40:00Z"
+  },
+  {
+    "id": "cmp_037",
+    "name": "ArcaGames",
+    "slug": "arcagames",
+    "initials": "AG",
+    "logo_color": "#9F1239",
+    "tagline": "Publicadora e estúdio de jogos competitivos para PC e consoles",
+    "industry": "Games",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Curitiba",
+      "state": "PR"
+    },
+    "website": "https://arcagames.tech.br",
+    "is_verified": false,
+    "transparency_index": 25,
+    "transparency_note": "Múltiplos relatos de ghosting após envio de protótipos e ausência total de faixas salariais.",
+    "created_at": "2024-11-28T15:05:00Z"
+  },
+  {
+    "id": "cmp_038",
+    "name": "ServidorSul",
+    "slug": "servidorsul",
+    "initials": "SS",
+    "logo_color": "#1E293B",
+    "tagline": "Bancos de dados gerenciados e infraestrutura bare-metal de alta disponibilidade",
+    "industry": "Infraestrutura",
+    "size_range": "11-50",
+    "headquarters": {
+      "city": "Porto Alegre",
+      "state": "RS"
+    },
+    "website": "https://servidorsul.tech.br",
+    "is_verified": true,
+    "transparency_index": 86,
+    "transparency_note": "Salários abertos em todas as posições e contato técnico direto com os fundadores.",
+    "created_at": "2025-03-17T09:00:00Z"
+  },
+  {
+    "id": "cmp_039",
+    "name": "ConectaB2B",
+    "slug": "conectab2b",
+    "initials": "CB",
+    "logo_color": "#047857",
+    "tagline": "Rede de compras corporativas e homologação automatizada de fornecedores",
+    "industry": "Marketplace",
+    "size_range": "120-250",
+    "headquarters": {
+      "city": "São Paulo",
+      "state": "SP"
+    },
+    "website": "https://conectab2b.tech.br",
+    "is_verified": true,
+    "transparency_index": 92,
+    "transparency_note": "Divulga remuneração fixa, variável e política de trabalho remoto com total clareza.",
+    "created_at": "2024-05-03T12:30:00Z"
+  },
+  {
+    "id": "cmp_040",
+    "name": "FrotaInteligente",
+    "slug": "frotainteligente",
+    "initials": "FI",
+    "logo_color": "#0369A1",
+    "tagline": "Manutenção preditiva por IoT e otimização de combustível para transporte pesado",
+    "industry": "Mobilidade",
+    "size_range": "51-120",
+    "headquarters": {
+      "city": "Campinas",
+      "state": "SP"
+    },
+    "website": "https://frotainteligente.tech.br",
+    "is_verified": true,
+    "transparency_index": 76,
+    "transparency_note": "Boas avaliações sobre o time técnico e divulgação salarial na maioria das vagas abertas.",
+    "created_at": "2025-04-22T14:45:00Z"
+  }
+]
